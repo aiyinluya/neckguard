@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { exercises, categories as exerciseCategories, difficultyLevels } from '../data/exercises';
 import { plans } from '../data/plans';
 import { STORAGE_KEYS, loadData, saveData, getToday } from '../utils/storage';
+import VideoPlayer from '../components/VideoPlayer';
 
 function ExerciseCard({ exercise, onSelect }) {
   const cat = exerciseCategories[exercise.category];
@@ -40,6 +41,15 @@ function ExerciseDetail({ exercise, onClose }) {
   const [timerActive, setTimerActive] = useState(false);
   const [seconds, setSeconds] = useState(0);
 
+  // Timer effect
+  useEffect(() => {
+    let interval;
+    if (timerActive) {
+      interval = setInterval(() => setSeconds(s => s + 1), 1000);
+    }
+    return () => clearInterval(interval);
+  }, [timerActive]);
+
   const handleComplete = () => {
     const logs = loadData(STORAGE_KEYS.EXERCISE_LOGS, []);
     logs.push({
@@ -73,6 +83,11 @@ function ExerciseDetail({ exercise, onClose }) {
             {difficultyLevels[exercise.difficulty].label}
           </span>
         </div>
+
+        {/* Video Player */}
+        {exercise.youtubeId && (
+          <VideoPlayer youtubeId={exercise.youtubeId} title={exercise.name} />
+        )}
 
         {/* Steps */}
         <h3 className="text-sm font-semibold text-slate-700 mb-2">动作步骤</h3>

@@ -7,6 +7,7 @@ export const exercises = [
     targetMuscle: '上斜方肌',
     difficulty: 'easy',
     duration: '每侧30秒 × 3组',
+    youtubeId: 'kXUQ0MzYj2I', // Neck stretch
     steps: [
       '坐立或站立，保持脊柱挺直',
       '左手放在背后，右肩主动下沉',
@@ -18,7 +19,6 @@ export const exercises = [
     tips: ['肩膀一定要主动下沉，不要耸肩', '不要用力过猛，感受拉伸即可', '配合缓慢呼吸'],
     mistakes: ['耸肩拉伸，效果大打折扣', '用力过猛导致疼痛', '憋气不呼吸'],
     tags: ['办公室', '居家', '肩颈'],
-    gifUrl: null,
   },
   {
     id: 'neck_flexion_stretch',
@@ -27,6 +27,7 @@ export const exercises = [
     targetMuscle: '颈后肌群',
     difficulty: 'easy',
     duration: '保持30秒 × 3组',
+    youtubeId: 'VG-4OsI3pY4', // Neck flexion stretch
     steps: [
       '坐立或站立，保持脊柱挺直',
       '双手十指交叉，放在后脑勺',
@@ -38,7 +39,6 @@ export const exercises = [
     tips: ['动作要缓慢，不要突然低头', '双手只是辅助，不要过度用力', '配合呼气下压'],
     mistakes: ['用力过猛导致头晕', '快速动作导致颈部扭伤', '耸肩参与'],
     tags: ['办公室', '居家', '颈椎'],
-    gifUrl: null,
   },
   {
     id: 'chest_stretch',
@@ -47,6 +47,7 @@ export const exercises = [
     targetMuscle: '胸小肌、胸大肌',
     difficulty: 'easy',
     duration: '每侧30秒 × 3组',
+    youtubeId: 't1hC1kT-2j8', // Doorway chest stretch
     steps: [
       '站在门口或墙角',
       '双手扶住门框或墙壁，手肘约90度',
@@ -58,7 +59,6 @@ export const exercises = [
     tips: ['肩膀保持下沉', '感受拉伸在胸部，而非肩膀', '可调整手肘高度改变拉伸角度'],
     mistakes: ['耸肩参与', '身体过度前倾导致腰部代偿', '拉伸到疼痛程度'],
     tags: ['办公室', '居家', '开胸'],
-    gifUrl: null,
   },
   {
     id: 'levator_stretch',
@@ -67,6 +67,7 @@ export const exercises = [
     targetMuscle: '斜角肌',
     difficulty: 'medium',
     duration: '每侧30秒 × 3组',
+    youtubeId: 'yK3bK7A3p9M', // Scalene stretch
     steps: [
       '坐立，右手放在背后或抓住椅子边缘',
       '头先向右旋转约45度',
@@ -78,7 +79,6 @@ export const exercises = [
     tips: ['先转头再侧倾是关键', '拉伸感应在颈部侧面深层', '避免耸肩'],
     mistakes: ['直接侧头没有先转头', '耸肩', '过度用力'],
     tags: ['办公室', '居家', '肩颈', '进阶'],
-    gifUrl: null,
   },
   {
     id: 'neck_rotation_stretch',
@@ -87,6 +87,7 @@ export const exercises = [
     targetMuscle: '颈椎旋转肌群',
     difficulty: 'easy',
     duration: '每侧20秒 × 3组',
+    youtubeId: 'kXUQ0MzYj2I',
     steps: [
       '坐立，保持脊柱挺直',
       '缓慢将头转向右侧',
@@ -98,7 +99,6 @@ export const exercises = [
     tips: ['下巴保持水平，不要上下倾斜', '缓慢旋转，不要甩头', '如果感到头晕立即停止'],
     mistakes: ['旋转过快', '下巴上下倾斜', '旋转到疼痛位置'],
     tags: ['办公室', '居家', '颈椎'],
-    gifUrl: null,
   },
 
   // === 强化运动 ===
@@ -109,6 +109,7 @@ export const exercises = [
     targetMuscle: '菱形肌、中下斜方肌',
     difficulty: 'easy',
     duration: '10次 × 3组',
+    youtubeId: 'z-6T1QkXiSI', // Scapular retraction
     steps: [
       '坐立或站立，双臂自然下垂',
       '深吸一口气',
@@ -121,7 +122,6 @@ export const exercises = [
     tips: ['不要耸肩，肩膀要向下', '重点是肩胛骨靠拢的感觉', '配合呼吸节奏'],
     mistakes: ['耸肩', '只后缩不下沉', '使用弹力带或负重时用力过猛'],
     tags: ['办公室', '居家', '背部'],
-    gifUrl: null,
   },
   {
     id: 'chin_tuck',
@@ -130,6 +130,7 @@ export const exercises = [
     targetMuscle: '颈深屈肌',
     difficulty: 'easy',
     duration: '10次 × 3组',
+    youtubeId: 'qwT0xSqf1Dk', // Chin tuck
     steps: [
       '坐立或站立，目视前方',
       '想象有人用手指推你的下巴',
@@ -142,7 +143,6 @@ export const exercises = [
     tips: ['这是"向后缩"，不是"向下低"', '想象做出"双下巴"的感觉', '幅度不需要大，精确更重要'],
     mistakes: ['低头而不是收下巴', '幅度过大导致颈部弯曲', '快速动作'],
     tags: ['办公室', '居家', '颈椎', '核心'],
-    gifUrl: null,
   },
   {
     id: 'ytwl',
@@ -151,6 +151,7 @@ export const exercises = [
     targetMuscle: '肩袖肌群、菱形肌、斜方肌',
     difficulty: 'medium',
     duration: '每种姿势10次',
+    youtubeId: 'M6nlhO8i1T8', // YTWL exercise
     steps: [
       '俯卧在床上或瑜伽垫上，或俯身站立',
       '双臂伸直，拇指朝上，手臂举过头顶呈 Y 形',
@@ -165,7 +166,6 @@ export const exercises = [
     tips: ['每个动作保持3秒', '感受背部肌肉收缩，而非手臂', '循序渐进，初期可不做L形'],
     mistakes: ['使用惯性甩臂', '耸肩', '只用手臂力量而非背部'],
     tags: ['居家', '健身房', '背部'],
-    gifUrl: null,
   },
   {
     id: 'prone_cobra',
@@ -174,6 +174,7 @@ export const exercises = [
     targetMuscle: '竖脊肌、颈伸肌群',
     difficulty: 'medium',
     duration: '10次 × 3组',
+    youtubeId: 'F6wn2qxxv2Q', // Prone cobra
     steps: [
       '俯卧在瑜伽垫上',
       '双手放在太阳穴两侧',
@@ -186,7 +187,6 @@ export const exercises = [
     tips: ['不要过度抬起，以舒适为限', '重点是肩胛骨后缩和颈部后侧肌群', '感受整个背部后侧的收缩'],
     mistakes: ['过度抬起导致腰部疼痛', '耸肩', '脖子过度后伸'],
     tags: ['居家', '背部', '进阶'],
-    gifUrl: null,
   },
   {
     id: 'isometric_neck',
@@ -195,6 +195,7 @@ export const exercises = [
     targetMuscle: '颈椎周围稳定肌群',
     difficulty: 'easy',
     duration: '每个方向10秒 × 3组',
+    youtubeId: 'qwT0xSqf1Dk',
     steps: [
       '坐立，一只手放在额头上',
       '头部用力向前推，手用力向后抵抗',
@@ -209,7 +210,6 @@ export const exercises = [
     tips: ['头部和手都要用力，但头部不移动', '力量大小以舒适为限', '保持正常呼吸'],
     mistakes: ['实际移动了头部', '用力过猛', '憋气'],
     tags: ['办公室', '居家', '颈椎'],
-    gifUrl: null,
   },
 
   // === 放松运动 ===
@@ -220,6 +220,7 @@ export const exercises = [
     targetMuscle: '膈肌、深层核心',
     difficulty: 'easy',
     duration: '10次 × 3组',
+    youtubeId: 'ZBhT6b8gDbA', // Diaphragmatic breathing
     steps: [
       '坐立或仰卧',
       '一手放在腹部，一手放在胸部',
@@ -232,7 +233,6 @@ export const exercises = [
     tips: ['肩膀保持放松不动', '呼吸要缓慢、深长', '压力时随时可以做'],
     mistakes: ['胸部大幅度起伏', '肩膀参与呼吸', '呼吸过快'],
     tags: ['办公室', '居家', '减压', '睡前'],
-    gifUrl: null,
   },
   {
     id: 'neck_self_massage',
@@ -241,6 +241,7 @@ export const exercises = [
     targetMuscle: '上斜方肌、颈后肌群',
     difficulty: 'easy',
     duration: '3-5分钟',
+    youtubeId: 'X8b9G7XjQl8', // Neck self massage
     steps: [
       '用右手放在左肩上方（上斜方肌）',
       '找到酸痛点（激痛点）',
@@ -253,7 +254,6 @@ export const exercises = [
     tips: ['力度以"酸爽"为准，不要疼痛', '保持呼吸，不要憋气', '可以配合热敷效果更好'],
     mistakes: ['过度用力导致淤青', '在骨骼上直接按压', '快速搓揉而非缓慢按压'],
     tags: ['办公室', '居家', '放松'],
-    gifUrl: null,
   },
   {
     id: 'wall_angel',
@@ -262,6 +262,7 @@ export const exercises = [
     targetMuscle: '肩袖、胸部拉伸、背部激活',
     difficulty: 'medium',
     duration: '10次 × 3组',
+    youtubeId: 'ExL1D4V8qKw', // Wall angel
     steps: [
       '背靠墙站立',
       '后脑勺、上背部、臀部贴墙',
@@ -274,7 +275,6 @@ export const exercises = [
     tips: ['核心微微收紧', '下背不要过度弓起', '活动范围以能保持贴墙为准'],
     mistakes: ['下背弓起离开墙壁', '耸肩', '强行活动导致疼痛'],
     tags: ['居家', '办公室', '体态'],
-    gifUrl: null,
   },
 ];
 
