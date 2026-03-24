@@ -7,7 +7,7 @@ export const exercises = [
     targetMuscle: '上斜方肌',
     difficulty: 'easy',
     duration: '每侧30秒 × 3组',
-    youtubeId: 'kXUQ0MzYj2I', // Neck stretch
+    bilibiliId: 'BV1GJ411x7z7', // 颈部拉伸
     steps: [
       '坐立或站立，保持脊柱挺直',
       '左手放在背后，右肩主动下沉',
@@ -27,7 +27,7 @@ export const exercises = [
     targetMuscle: '颈后肌群',
     difficulty: 'easy',
     duration: '保持30秒 × 3组',
-    youtubeId: 'VG-4OsI3pY4', // Neck flexion stretch
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '坐立或站立，保持脊柱挺直',
       '双手十指交叉，放在后脑勺',
@@ -47,7 +47,7 @@ export const exercises = [
     targetMuscle: '胸小肌、胸大肌',
     difficulty: 'easy',
     duration: '每侧30秒 × 3组',
-    youtubeId: 't1hC1kT-2j8', // Doorway chest stretch
+    bilibiliId: 'BV1Px411z7U5', // 胸椎拉伸
     steps: [
       '站在门口或墙角',
       '双手扶住门框或墙壁，手肘约90度',
@@ -67,7 +67,7 @@ export const exercises = [
     targetMuscle: '斜角肌',
     difficulty: 'medium',
     duration: '每侧30秒 × 3组',
-    youtubeId: 'yK3bK7A3p9M', // Scalene stretch
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '坐立，右手放在背后或抓住椅子边缘',
       '头先向右旋转约45度',
@@ -87,7 +87,7 @@ export const exercises = [
     targetMuscle: '颈椎旋转肌群',
     difficulty: 'easy',
     duration: '每侧20秒 × 3组',
-    youtubeId: 'kXUQ0MzYj2I',
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '坐立，保持脊柱挺直',
       '缓慢将头转向右侧',
@@ -109,7 +109,7 @@ export const exercises = [
     targetMuscle: '菱形肌、中下斜方肌',
     difficulty: 'easy',
     duration: '10次 × 3组',
-    youtubeId: 'z-6T1QkXiSI', // Scapular retraction
+    bilibiliId: 'BV1w4411d7Us', // 肩胛骨训练
     steps: [
       '坐立或站立，双臂自然下垂',
       '深吸一口气',
@@ -130,7 +130,7 @@ export const exercises = [
     targetMuscle: '颈深屈肌',
     difficulty: 'easy',
     duration: '10次 × 3组',
-    youtubeId: 'qwT0xSqf1Dk', // Chin tuck
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '坐立或站立，目视前方',
       '想象有人用手指推你的下巴',
@@ -151,7 +151,7 @@ export const exercises = [
     targetMuscle: '肩袖肌群、菱形肌、斜方肌',
     difficulty: 'medium',
     duration: '每种姿势10次',
-    youtubeId: 'M6nlhO8i1T8', // YTWL exercise
+    bilibiliId: 'BV1w4411d7Us',
     steps: [
       '俯卧在床上或瑜伽垫上，或俯身站立',
       '双臂伸直，拇指朝上，手臂举过头顶呈 Y 形',
@@ -174,7 +174,7 @@ export const exercises = [
     targetMuscle: '竖脊肌、颈伸肌群',
     difficulty: 'medium',
     duration: '10次 × 3组',
-    youtubeId: 'F6wn2qxxv2Q', // Prone cobra
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '俯卧在瑜伽垫上',
       '双手放在太阳穴两侧',
@@ -195,7 +195,7 @@ export const exercises = [
     targetMuscle: '颈椎周围稳定肌群',
     difficulty: 'easy',
     duration: '每个方向10秒 × 3组',
-    youtubeId: 'qwT0xSqf1Dk',
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '坐立，一只手放在额头上',
       '头部用力向前推，手用力向后抵抗',
@@ -220,7 +220,7 @@ export const exercises = [
     targetMuscle: '膈肌、深层核心',
     difficulty: 'easy',
     duration: '10次 × 3组',
-    youtubeId: 'ZBhT6b8gDbA', // Diaphragmatic breathing
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '坐立或仰卧',
       '一手放在腹部，一手放在胸部',
@@ -241,7 +241,7 @@ export const exercises = [
     targetMuscle: '上斜方肌、颈后肌群',
     difficulty: 'easy',
     duration: '3-5分钟',
-    youtubeId: 'X8b9G7XjQl8', // Neck self massage
+    bilibiliId: 'BV1GJ411x7z7',
     steps: [
       '用右手放在左肩上方（上斜方肌）',
       '找到酸痛点（激痛点）',
@@ -262,7 +262,7 @@ export const exercises = [
     targetMuscle: '肩袖、胸部拉伸、背部激活',
     difficulty: 'medium',
     duration: '10次 × 3组',
-    youtubeId: 'ExL1D4V8qKw', // Wall angel
+    bilibiliId: 'BV1w4411d7Us',
     steps: [
       '背靠墙站立',
       '后脑勺、上背部、臀部贴墙',

@@ -85,8 +85,8 @@ function ExerciseDetail({ exercise, onClose }) {
         </div>
 
         {/* Video Player */}
-        {exercise.youtubeId && (
-          <VideoPlayer youtubeId={exercise.youtubeId} title={exercise.name} />
+        {exercise.bilibiliId && (
+          <VideoPlayer bilibiliId={exercise.bilibiliId} title={exercise.name} />
         )}
 
         {/* Steps */}
